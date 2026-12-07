@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Oasis Finds — Katalog Racun Shopee &amp; Gadget Rumah Viral (@OasisSongshopee)</title>
+  <meta name="description" content="Katalog link resmi Racun Shopee harian dari Oasis Finds (@OasisSongshopee). Cari nomor produk #01-#12 dari video Reels, Shorts, dan TikTok kamu." />
+  <meta name="theme-color" content="#12100E" />
+  <style>
+    :root {
+      --bg: #12100E;
+      --surface: #1C1815;
+      --surface-hi: #26201B;
+      --border: #362D26;
+      --text: #FAF6F1;
+      --muted: #B8ABA0;
+      --accent: #F97316;
+      --accent-hover: #EA580C;
+      --gold: #FACC15;
+      --emerald: #22C55E;
+      --tiktok: #14B8A6;
+      --radius: 16px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+    .hero {
+      background: linear-gradient(155deg, #241A13 0%, #171310 68%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px 20px 18px;
+      margin-bottom: 18px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-row > div { min-width: 0; }
+    .monogram {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #F97316 0%, #DC2626 100%);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+      color: #12100E;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(249, 115, 22, 0.28);
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .brand-handle {
+      margin: 2px 0 0;
+      font-size: 13.5px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .hero-sub {
+      margin: 12px 0 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--surface-hi);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 160ms var(--ease), border-color 160ms var(--ease);
+    }
+    .social-pill:hover, .social-pill:focus-visible {
+      border-color: var(--accent);
+      background: #2E241C;
+      outline: none;
+    }
+    .search-box {
+      position: relative;
+      margin-bottom: 12px;
+    }
+    .search-input {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 150ms var(--ease);
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-input::placeholder { color: #8A7E74; }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 4px;
+      margin-bottom: 14px;
+    }
+    .chip {
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 150ms var(--ease), color 150ms var(--ease), border-color 150ms var(--ease);
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #12100E;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 160ms var(--ease), background 160ms var(--ease);
+    }
+    .card:hover {
+      border-color: #564538;
+      background: var(--surface-hi);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .num-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: #2C2118;
+      border: 1px solid #593A22;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .cat-tag {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 600;
+      text-align: right;
+    }
+    .hook {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--text);
+    }
+    .prod-title {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .meta-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 2px;
+    }
+    .price {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+    .sold {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(34, 197, 94, 0.12);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+    .btn-buy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      padding: 0 16px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 800;
+      background: var(--accent);
+      color: #12100E;
+      border: 0;
+      cursor: pointer;
+      transition: background 150ms var(--ease);
+    }
+    .btn-buy:hover, .btn-buy:focus-visible {
+      background: var(--accent-hover);
+      color: #FAF6F1;
+      outline: none;
+    }
+    .btn-alt {
+      background: #1B2D2B;
+      color: #99F6E4;
+      border: 1px solid #2A504B;
+    }
+    .btn-alt:hover { background: #233E3B; color: #CCFBF1; }
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 150ms var(--ease), color 150ms var(--ease);
+    }
+    .btn-copy:hover { border-color: var(--gold); color: var(--text); }
+    .empty {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: #8E8277;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="monogram" aria-hidden="true">OF</div>
+        <div>
+          <h1 class="brand-title">Oasis Finds — Racun Shopee</h1>
+          <p class="brand-handle">@OasisSongshopee · Katalog Link Resmi #01–#12</p>
+        </div>
+      </div>
+      <p class="hero-sub">
+        Cari <strong>nomor produk (#01–#12)</strong> dari video YouTube Shorts, Facebook Reels, atau TikTok kami untuk langsung menuju halaman promo Shopee resmi.
+      </p>
+      <nav class="social-row" aria-label="Akun Resmi Oasis Finds">
+        <a class="social-pill" href="https://www.youtube.com/@OasisSongshopee" target="_blank" rel="noopener noreferrer">YouTube Shorts</a>
+        <a class="social-pill" href="https://www.instagram.com/oasissongshopee/" target="_blank" rel="noopener noreferrer">Instagram</a><a class="social-pill" href="https://www.threads.com/@oasissongshopee" target="_blank" rel="noopener noreferrer">Threads</a><a class="social-pill" href="https://www.tiktok.com/@oasissong" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a class="social-pill" href="#katalog">Katalog 12 Produk</a>
+      </nav>
+    </header>
+
+    <section id="katalog" aria-label="Pencarian dan Daftar Produk">
+      <div class="search-box">
+        <input id="q" class="search-input" type="search" placeholder="Cari nomor (#01, #02) atau nama barang (lampu, vacuum, chopper)..." aria-label="Cari produk Racun Shopee" />
+      </div>
+      <div id="chips" class="chips" role="tablist" aria-label="Filter kategori"></div>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden>Produk tidak ditemukan. Coba ketik nomor <strong>01</strong> sampai <strong>12</strong>.</div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>Transparansi Afiliasi:</strong> Halaman ini berisi tautan afiliasi resmi (Shopee Affiliate ID 11329470414 &amp; mitra e-commerce resmi). Harga dapat berubah sewaktu-waktu mengikuti promo toko.</div>
+      <div>Diperbarui: 2026-12-08 · Oasis Finds (@OasisSongshopee)</div>
+    </footer>
+  </main>
+
+  <script>
+    const PRODUCTS = [{"number": "01", "sku": "OASIS-H01", "collection": "Lampu & Kamar Estetik", "short_hook": "Lampu Lemari Otomatis Nyala Sendiri!", "display_title": "Lampu Sensor Gerak Magnetic Motion Sensor Lampu Stick Panjang LED/Lampu tidur LED tombol multifungsi", "catalog_title": "Lampu Sensor Gerak LED Magnetik USB Rechargeable Wireless Lemari Tangga Dapur Estetik", "price_text": "Rp25.700", "sold_text": "10RB+ terjual", "highlights": ["Otomatis menyala saat mendeteksi gerakan dalam jarak 3 meter — hemat baterai", "Pasang tanpa bor: dilengkapi strip magnet 3M kuat untuk lemari, dapur, tangga", "Rechargeable USB Type-C, sekali cas tahan hingga 30 hari pemakaian normal", "3 mode pintar: Always ON, Sensor Malam, dan OFF"], "hashtags": ["#RacunShopee", "#LampuSensorGerak", "#KamarEstetik"], "shopee_item_id": "22361968859", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/8KrOJZN5t3", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "02", "sku": "OASIS-H02", "collection": "Bersih-Bersih Otomatis", "short_hook": "Sedot Debu Keyboard & Mobil 5 Detik!", "display_title": "COOGER Vacuum Cleaner Cordless 5-IN-1 Penyedot Debu 21000Pa Alat Sedot Debu Mobil Rumah Mini Portable Hapus Tungau Hisap Kuat Baterai", "catalog_title": "Mini Vacuum Cleaner Portable Wireless 2in1 Blower Penyedot Debu Mobil Keyboard Meja USB", "price_text": "Rp199.000", "sold_text": "10RB+ terjual", "highlights": ["Daya hisap kuat + fungsi blower tiup debu untuk sela keyboard dan AC mobil", "Filter HEPA bisa dicuci ulang — awet dan hemat biaya perawatan", "Desain ringkas seukuran botol minum, mudah disimpan di laci atau dashboard mobil", "Charging USB Type-C, baterai awet 25-30 menit non-stop"], "hashtags": ["#RacunShopee", "#MiniVacuum", "#GadgetRumah"], "shopee_item_id": "5552705266", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/7VIHKNoEPQ", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "03", "sku": "OASIS-H03", "collection": "Bersih-Bersih Otomatis", "short_hook": "Cuci Tangan Tanpa Sentuh, Langsung Busa!", "display_title": "Soap Dispenser Automatic Rechargeable Foam Handwash Temperature Display Tempat Sabun Cuci Tangan Sensor Otomatis", "catalog_title": "Dispenser Sabun Cuci Tangan Otomatis Sensor Infrared Foam Busa USB Anti Bocor Estetik", "price_text": "Rp225.000", "sold_text": "494 terjual", "highlights": ["Sensor inframerah responsif 0.25 detik — higienis tanpa menyentuh botol", "Mengubah sabun cair biasa (campur air 1:3) jadi busa lembut melimpah, hemat sabun 50%", "Tahan percikan air IPX4 dengan baterai cas USB tahan 2-3 bulan", "Bisa diletakkan di wastafel atau tempel dinding tanpa paku"], "hashtags": ["#RacunShopee", "#DispenserSabunOtomatis", "#KamarMandiEstetik"], "shopee_item_id": "14191729251", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/6q2aXASiVq", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "04", "sku": "OASIS-H04", "collection": "Dapur & Kopi Praktis", "short_hook": "Haluskan Bumbu Dapur 15 Detik Tanpa Ngulek!", "display_title": "ecentio Chopper Mini Elektrik 250ml Plastik 6 Pisau Blender Bumbu Dapur Portable USB Rechargeable", "catalog_title": "Chopper Mini Elektrik USB 6 Mata Pisau 250ml Penggiling Bumbu Dapur Bawang Cabai Portable", "price_text": "Rp38.000", "sold_text": "10RB+ terjual", "highlights": ["6 mata pisau stainless steel 304 tajam — haluskan bawang, cabai & bumbu dalam 15 detik", "Kapasitas pas 250ml Food Grade, aman untuk bumbu harian dan MPASI", "Tanpa kabel, cas ulang USB Type-C — praktis untuk dapur minimalis & anak kos", "Sekali tekan langsung halus, wadah mudah dilepas dan dicuci cepat"], "hashtags": ["#RacunShopee", "#ChopperMini", "#DapurMinimalis"], "shopee_item_id": "29806369720", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/9KjvVYFaC7", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "05", "sku": "OASIS-H05", "collection": "Meja Kerja & Organizer", "short_hook": "Sembunyikan Kabel Kusut Dalam 1 Menit!", "display_title": "Informa Anca Kotak Organizer Kabel 26x9.1x5.8 cm Cable Organizer Pengatur Kabel Cable Holder Box Kabel", "catalog_title": "Kotak Organizer Kabel Stopkontak Meja Minimalis Penutup Colokan Listrik Anti Berantakan", "price_text": "Rp49.500", "sold_text": "458 terjual", "highlights": ["Merapikan stopkontak 4-6 lubang, adaptor laptop, dan charger sekaligus", "Tutup motif kayu estetik + lubang ventilasi pembuangan panas di bagian bawah", "Melindungi colokan listrik dari debu, cipratan, dan jangkauan anak/hewan peliharaan", "Material ABS tebal tahan panas — meja kerja dan ruang TV langsung rapi seketika"], "hashtags": ["#RacunShopee", "#DeskSetup", "#OrganizerKabel"], "shopee_item_id": "25995463290", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/3g5YlMbcP7", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "06", "sku": "OASIS-H06", "collection": "Lampu & Kamar Estetik", "short_hook": "Jam Meja LED Cermin Bikin Kamar Mewah!", "display_title": "Alarm Clock Mirror LED Meja Jam Digital Display /Jam Mirror", "catalog_title": "Jam Meja Digital LED Mirror Minimalis Alarm Suhu Ruang Estetik Kabel USB & Baterai", "price_text": "Rp79.669", "sold_text": "1RB+ terjual", "highlights": ["Layar cermin (mirror finish) lebar menampilkan jam, tanggal, dan suhu ruangan real-time", "3 tingkat kecerahan LED otomatis meredup di malam hari agar tidur tidak terganggu", "Fitur Dual Alarm + Snooze 5 menit dan sensor tepuk suara saat mode baterai", "Cocok untuk meja belajar, nakas kamar tidur, hingga desk setup gaming"], "hashtags": ["#RacunShopee", "#JamMejaLED", "#DekorasiKamar"], "shopee_item_id": "28843003437", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/8KrOJxEIDo", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "07", "sku": "OASIS-H07", "collection": "Dapur & Kopi Praktis", "short_hook": "Snack Gak Bakal Melempem Lagi!", "display_title": "KAMJE Mini Hand Heat Sealer Portable Alat Perekat Plastik Makanan Snack Serbaguna 20W KMJ7235", "catalog_title": "Mini Food Sealer Portable USB 2in1 Perekat & Pemotong Plastik Snack Kedap Udara Magnet", "price_text": "Rp43.282", "sold_text": "2RB+ terjual", "highlights": ["Langsung panas dalam 1 detik tanpa tunggu lama — tutup rapat kemasan keripik & bumbu", "2-in-1: sisi kanan penyegel panas (sealer), sisi kiri pisau mini pembuka plastik", "Dilengkapi magnet di belakang — tempel rapi di pintu kulkas agar tidak hilang", "Rechargeable USB Type-C, tidak perlu beli baterai AA terus-menerus"], "hashtags": ["#RacunShopee", "#FoodSealer", "#AlatDapurUnik"], "shopee_item_id": "44800599534", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/3qOyxhI1kV", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "08", "sku": "OASIS-H08", "collection": "Bersih-Bersih Otomatis", "short_hook": "Sikat Kerak Kamar Mandi Tanpa Capek!", "display_title": "Krisbow Sikat Pembersih Elektrik Cordless - Putih Electric Scrubber Cordless Cleaning Brush Alat Kebersihan", "catalog_title": "Sikat Elektrik Pembersih Kamar Mandi Dapur 5in1 Cordless Spin Scrubber Waterproof USB", "price_text": "Rp520.900", "sold_text": "4RB+ terjual", "highlights": ["Putaran motor elektrik bertenaga merontokkan kerak wastafel, kompor, dan nat keramik", "5 kepala sikat ganti cepat: nilon keras, spons, kain poles, kawat halus, sudut sempit", "Body tahan air IPX6 aman dipakai bersama sabun pembersih", "Cas ulang USB Type-C + gantungan dinding tempel gratis"], "hashtags": ["#RacunShopee", "#SikatElektrik", "#BersihBersihRumah"], "shopee_item_id": "26963175012", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/4Vefkw1oks", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "09", "sku": "OASIS-H09", "collection": "Dapur & Kopi Praktis", "short_hook": "Rak Putar 360° Estetik: Bumbu & Skincare Rapi!", "display_title": "JUKTA COD Rak Makeup Gold 360° Rak Rotating Rak Bumbu Putar Makeup Organizers Bertingkat Rak Dapur Kosmetik Multifungsi", "catalog_title": "Rak Bumbu Dapur Putar 360 Derajat Tray Organizer Anti Slip Estetik Kulkas & Meja Makan", "price_text": "Rp59.000", "sold_text": "6RB+ terjual", "highlights": ["Bearing halus berputar 360 derajat — tidak perlu bongkar botol depan saat ambil bumbu belakang", "Permukaan anti-slip TPR menjaga botol kaca/kecap tidak mudah tergelincir", "Multifungsi aksen gold estetik: cocok untuk rak skincare meja rias, bumbu dapur & kulkas", "Tepi tinggi 4.5cm mencegah botol jatuh saat diputar cepat"], "hashtags": ["#RacunShopee", "#RakBumbuPutar", "#DapurRapi"], "shopee_item_id": "26456517040", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/114naVxHC3", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "10", "sku": "OASIS-H10", "collection": "Lampu & Kamar Estetik", "short_hook": "Kamar Wangi + Efek Api Estetik Tanpa Panas!", "display_title": "Humidifier Aromaterapi Efek Api LED | Flame Aroma Diffuser Type C | Pelembap Udara Lampu Suasana", "catalog_title": "Humidifier Diffuser Aromaterapi Mini LED Flame Api Estetik Pelembab Udara Kamar AC USB", "price_text": "Rp225.000", "sold_text": "14 terjual", "highlights": ["Efek kabut + LED menyerupai nyala api hangat yang menenangkan (100% dingin & aman)", "Cukup teteskan 2-3 tetes essential oil untuk kamar wangi spa sepanjang malam", "Auto shut-off pintar saat air habis — aman ditinggal tidur", "Suara ultrasonik senyap <30dB tidak mengganggu tidur atau kerja"], "hashtags": ["#RacunShopee", "#DiffuserEstetik", "#KamarWangi"], "shopee_item_id": "28321671786", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/W8WzN9ANr", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "11", "sku": "OASIS-H11", "collection": "Dapur & Kopi Praktis", "short_hook": "Dapur Sempit Jadi Lega Pakai Rak Piring 2 Tingkat!", "display_title": "Rak Piring Stainless Minimalis Susun Tingkat Rak Piring Serbaguna Rak Piring Mini Berkualitas", "catalog_title": "Rak Piring Stainless 2 Tingkat Minimalis Mini Dapur Peniris Mangkok Gelas Sendok Anti Karat", "price_text": "Rp98.000", "sold_text": "2RB+ terjual", "highlights": ["Desain 2 tingkat hemat tempat — muat belasan piring, mangkok, gelas & sendok sekaligus", "Rangka stainless steel kokoh tahan lembab dan mudah dibersihkan di samping wastafel", "Dilengkapi nampan penampung tetesan air agar meja dapur tetap kering & higienis", "Plus tempat sendok & gantungan gelas samping — cocok untuk dapur kos & apartemen mini"], "hashtags": ["#RacunShopee", "#RakPiringMinimalis", "#DapurRapi"], "shopee_item_id": "", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/5fqulYgdyt", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}, {"number": "12", "sku": "OASIS-H12", "collection": "Dapur & Kopi Praktis", "short_hook": "Sulap Bawah Wastafel Berantakan Jadi Rapi Seketika!", "display_title": "DIY Storey Rack | Rak Dapur Susun Bawah Wastafel | Penyimpanan Tutup Panci Stainless 4/8 Tingkat Adjustable", "catalog_title": "Rak Dapur Susun Bawah Wastafel Adjustable Stainless 4/8 Tingkat Organizer Panci & Tutup Panci", "price_text": "Rp98.341", "sold_text": "4RB+ terjual", "highlights": ["Tinggi ambalan bisa diatur (adjustable) — fleksibel muat panci besar, wajan & botol sabun", "Maksimalkan ruang kosong bawah wastafel atau kabinet dapur tanpa perlu bor dinding", "Konstruksi kokoh dengan penyangga stabil untuk tumpukan panci & tutup panci berat", "Rakit cepat tanpa alat rumit — langsung rapi dalam 5 menit!"], "hashtags": ["#RacunShopee", "#RakBawahWastafel", "#OrganizerDapur"], "shopee_item_id": "", "affiliate_links": {"shopee_id": "https://s.shopee.co.id/5qAKxtIEwz", "tiktok_shop_tokopedia": "", "tokopedia_affiliate": "", "lazada_id": "", "blibli_id": "", "involve_asia_or_other": ""}}];
+    const CATEGORIES = ["Semua", ...["Bersih-Bersih Otomatis", "Dapur & Kopi Praktis", "Lampu & Kamar Estetik", "Meja Kerja & Organizer"]];
+    let activeCat = "Semua";
+
+    const chipsEl = document.getElementById("chips");
+    const gridEl = document.getElementById("grid");
+    const emptyEl = document.getElementById("empty");
+    const qEl = document.getElementById("q");
+
+    function renderChips() {
+      chipsEl.innerHTML = "";
+      CATEGORIES.forEach(cat => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip" + (cat === activeCat ? " active" : "");
+        b.textContent = cat;
+        b.setAttribute("aria-pressed", String(cat === activeCat));
+        b.addEventListener("click", () => {
+          activeCat = cat;
+          renderChips();
+          renderGrid();
+        });
+        chipsEl.appendChild(b);
+      });
+    }
+
+    function copyText(url, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+          const orig = btn.textContent;
+          btn.textContent = "Link tersalin!";
+          setTimeout(() => { btn.textContent = orig; }, 1600);
+        });
+      }
+    }
+
+    function renderGrid() {
+      const raw = (qEl.value || "").trim().toLowerCase().replace(/^#/, "");
+      const items = PRODUCTS.filter(p => {
+        if (activeCat !== "Semua" && p.collection !== activeCat) return false;
+        if (!raw) return true;
+        const hay = (p.number + " " + p.sku + " " + p.short_hook + " " + p.display_title + " " + p.collection).toLowerCase();
+        return hay.includes(raw);
+      });
+      gridEl.innerHTML = "";
+      emptyEl.hidden = items.length > 0;
+
+      items.forEach(p => {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.id = "item-" + p.number;
+
+        const links = p.affiliate_links || {};
+        let extraBtns = "";
+        if (links.tiktok_shop_tokopedia) {
+          extraBtns += `<a class="btn-buy btn-alt" href="${links.tiktok_shop_tokopedia}" target="_blank" rel="noopener noreferrer nofollow sponsored">Beli via TikTok / Tokopedia</a>`;
+        }
+        if (links.lazada_id) {
+          extraBtns += `<a class="btn-buy btn-alt" href="${links.lazada_id}" target="_blank" rel="noopener noreferrer nofollow sponsored">Beli di Lazada</a>`;
+        }
+        if (links.blibli_id) {
+          extraBtns += `<a class="btn-buy btn-alt" href="${links.blibli_id}" target="_blank" rel="noopener noreferrer nofollow sponsored">Beli di Blibli</a>`;
+        }
+        if (links.involve_asia_or_other) {
+          extraBtns += `<a class="btn-buy btn-alt" href="${links.involve_asia_or_other}" target="_blank" rel="noopener noreferrer nofollow sponsored">Cek Promo Toko Lainnya</a>`;
+        }
+
+        card.innerHTML = `
+          <div class="card-top">
+            <span class="num-badge">NO. #${p.number}</span>
+            <span class="cat-tag">${p.collection}</span>
+          </div>
+          <h2 class="hook">${p.short_hook}</h2>
+          <p class="prod-title">${p.display_title}</p>
+          <div class="meta-row">
+            <span class="price">${p.price_text}</span>
+            <span class="sold">${p.sold_text}</span>
+          </div>
+          <div class="btn-stack">
+            <a class="btn-buy" href="${links.shopee_id}" target="_blank" rel="noopener noreferrer nofollow sponsored">Beli Resmi di Shopee</a>
+            ${extraBtns}
+            <button type="button" class="btn-copy">Salin Link #${p.number}</button>
+          </div>
+        `;
+        const copyBtn = card.querySelector(".btn-copy");
+        copyBtn.addEventListener("click", () => copyText(links.shopee_id, copyBtn));
+        gridEl.appendChild(card);
+      });
+    }
+
+    qEl.addEventListener("input", renderGrid);
+    renderChips();
+    renderGrid();
+  </script>
+</body>
+</html>
